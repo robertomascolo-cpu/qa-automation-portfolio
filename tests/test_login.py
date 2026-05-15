@@ -1,4 +1,6 @@
 from pages.login_page import LoginPage
+from data.login_data import valid_user
+
 
 def test_valid_login(page):
 
@@ -7,8 +9,8 @@ def test_valid_login(page):
     login_page.open()
 
     login_page.login(
-        "standard_user",
-        "secret_sauce"
+        valid_user["username"],
+        valid_user["password"]
     )
 
     login_page.verify_login_successful()
