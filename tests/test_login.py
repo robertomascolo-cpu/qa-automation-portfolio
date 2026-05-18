@@ -1,7 +1,8 @@
 from pages.login_page import LoginPage
 from data.login_data import valid_user
+import pytest
 
-
+@pytest.mark.smoke
 def test_valid_login(page):
 
     login_page = LoginPage(page)

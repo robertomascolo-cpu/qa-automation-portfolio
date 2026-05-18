@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+
+reports/
+playwright-report/
+test-results/
+
+.vscode/
+.idea/
